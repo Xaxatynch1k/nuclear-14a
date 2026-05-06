@@ -1,0 +1,13 @@
+project_id: '763261'
+api_token_env: CROWDIN_PERSONAL_TOKEN
+base_path: "."
+
+files:
+  - source: /Resources/Prototypes/**/*.yml
+    translation: /Resources/Prototypes/Locale/%two_letters_code%/%original_path%/%file_name%
+    # Вот это заставит Crowdin (даже бесплатный) оставить только 2 поля:
+    type: yaml
+    content_segmentation: true
+    translatable_elements:
+      - name
+      - description
